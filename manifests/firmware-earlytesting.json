@@ -1,28 +1,28 @@
 {
   "channel": "earlytesting",
-  "updated": "2026-11-24T05:53:31Z",
-  "version": "20261124_0542",
+  "updated": "2026-12-08T00:17:10Z",
+  "version": "20261208_0002",
   "boards": {
     "1000T": {
       "targets": {
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-1000T-F103VC-STLink-Full.bin",
-          "stlinkSha256": "71bd6f8010d319ca64117edc961df664af3cb7988024d70a0f2e58bb0d3cde55",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNnlyaVJSWW1LRmZMdGNkMEJOamkvVmV4eDkxbXRGZTBKVFc3U2ZaWHI2NlV3dkYzRjJRUTZiMzdlNmFkTVRGNTVvMzFlVEE2cUlFdnREdi9xdDhLd1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5Mjg0CWZpbGU6UGFjdG9UZWNoLTEwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4KanBCeVdKMnNxUUJGcHl5aW5GOG9PTWZLcko4M2hZWU5RaU9QMmNkYkRpZHZJL3VaL3lsYU1xNjZRdjFPVUV3VHNMbUIwWmZJVWFCWm4zMGs4NnI3QUE9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/1000T-F103VC/20261124_0542/1000T-F103VC.pfw",
-          "size": 84701,
-          "sha256": "2dfb4f9ecca8b251b1458c367bb3f065e9bbdb9f2169472c9c95d07f531bc3a2",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjRRUjloVzE1aWtreHplVUNGTnd1RDRKMnVyMkdRYUpYTFZpTXNVMUtlRkVUS0U5Y3NzNE14ckNvOFlqMVJWZ1I4N3dPcHdZK051TVhObGVsWkVCNmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MjgwCWZpbGU6MTAwMFQtRjEwM1ZDLnBmdwpGR1R5U0k2YWY2cXcwUlRHZ0xsUFZSYzRrWXdFNHhBbExha0RZUkNKWmFsSGloUmF1cDNWVnVySlZ2QTZxZ0taOFhLeGhtM1RqRTlhR0hYN0VPZ0ZEUT09Cg==",
+          "stlinkSha256": "d8c36e3b1bcc70e370beb1fbad7ab6cb893395ff6ab8e8a661a7b8c225624d23",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjBhdDI3WE9DTE8zNzh1MFVwaXNMNEtid21iM3BXcW8waHVGUmhqWWk3cmVhQnhQS0R4VkdyYWl5Z0JvSGdmZE14cXkyTUloYTVmNWdvelpVazg1dWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTc4CWZpbGU6UGFjdG9UZWNoLTEwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4KN0VYUE9ManFya0praktEUDFkeHNZaURoeGpGWTFuTDI5eHlCRVBwSGRhbDIxaUl6ZEVhTS91VW5OT2NQZjY5eGdtUUxQNGlJYUZDaHR3eXV2YkhTQWc9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/1000T-F103VC/20261208_0002/1000T-F103VC.pfw",
+          "size": 84700,
+          "sha256": "f93dd12f6464b78b6c5fc4e7adeda10a462efc17802e5ea0a9aa0d83ea7e4f19",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjFmaE93cDVZU1hyWEUvWGtORVdMeU4xYTI5Zy9IYzIvZHlYQmxDNEV1OWQ4MlluS0g0Z0VQdnBKYmlpZ21RTElJOHQvaFJyV3JyQXFnRkYrbm1uVnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTc1CWZpbGU6MTAwMFQtRjEwM1ZDLnBmdwp5UWFXZnEyczBzRWN0Zmk4d3ZGcUdWR0o4a1RMNDUrWXlBR1hMSDU1RGxVTmN1dVM3d0tBeG11RWxzTG02UnBIMUdDbHJPbHdUd3JJN1hvV1kwSm5EUT09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/1000T-F103VC/20261124_0542/1000T-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/1000T-F103VC/20261208_0002/1000T-F103VC-L3.pfw",
             "size": 101120,
-            "sha256": "40c766159e1fefd831bc1254545eb949fb827819094efa7ed75791a95e840b8c",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNngwT01HMnVMTDl3UVM1L2RXZFd2cldtQ3ZNVFZXUCswTDJaUVY0eWZjT2dieVpscUZFYkpZRitoeEMxM0k3RUlldTVkK2dnWi9rTWhvVktJeUhUTGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MjgyCWZpbGU6MTAwMFQtRjEwM1ZDLUwzLnBmdwpQZUE1WGhucFBJK0hGaU5lRVhySzhaL1JQSXQ5YmJtUVExaWxaN0xJTDFyNzhGczYxYmJpN3hYMWZSa1lkSXJBRUlLQXVaUFFoV2h1dGh5L0hSM0ZEQT09Cg==",
+            "sha256": "17f827c0f7dd07305471cfd0cb2736e488f2ccc4e602bf65db496c314b6021b2",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjc3Qld5YlNQOWNFUmFUakJuWHhPY1NwT0UyZmdueDdQSlZuWEZBWGc1d0s4V21XbVErTmNUYXpiWXJ1bXBlbU9rT1M5ckU3ait6Y3BxMkRhMGowVHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTc2CWZpbGU6MTAwMFQtRjEwM1ZDLUwzLnBmdwpWWkZmY2NWOGkwV21FQkR2Q1JKNGFDSm1kTUtMZXlLaHRUd0ttY0xIaXNDNk9pd0RDbGZuNTFMMzBGWHN0SnVrREJ2RHZpQUhySHRIZEkwOXFjOEVBdz09Cg==",
             "minLayout": 3
           }
         }
@@ -31,32 +31,32 @@
     "2000H": {
       "targets": {
         "F103VB": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VB",
           "flashKb": 128,
           "ota": false,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-2000H-F103VB-STLink-Full.bin",
-          "stlinkSha256": "a528dfaa7a18c3f61b9c22c2b6a2adc88f63ba13567195efbb5fc55b10375670",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNis1VUJDTE5YMC91Y1dlQy8rSVdadTloanpaQkRHUmxjcURYQzF3cWEzT0VOWmRxZTVJTzBJK2ZGWG9ubXlNNXdmOFFUMDllQzFncUFvdEN6TDZacXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5Mjk3CWZpbGU6UGFjdG9UZWNoLTIwMDBILUYxMDNWQi1TVExpbmstRnVsbC5iaW4KNU15TlI5eFNIUlppYXNubVJpeXdEVE9vNys0NzRXMUVPYTVrVnFsTlpmOFRwVzY2Ykg5NWxuaU1UcDY0Y3cyTEtUWDUrdFBWbDFOckhWQ0V3SCt2QUE9PQo="
+          "stlinkSha256": "a6a1313472c38f2ad05fbc6df31a3cce230d3727302318968eeb2211d25444af",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNi9UNk01WlA4TGNtMHpqSnBodFVEaFV5cW5hSG9GMUF0SElnc21OZVVJZlJoa0c5M1JKYzBXeDhVSDA2eDdhNEZFcVJDbkcxSXBPUFdQeFdnaTVCZ0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTg5CWZpbGU6UGFjdG9UZWNoLTIwMDBILUYxMDNWQi1TVExpbmstRnVsbC5iaW4Ka0F6THlGS20yQ3p0RXVpZDRSNzVkZTh1UnAySDhJQmtoMFU2OEdhMW1KNU8vSWpTVlVrWlZlME50SHFEa29nQ004VW5TT0twRmozeTdxeHRhenZlQ1E9PQo="
         },
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-2000H-F103VC-STLink-Full.bin",
-          "stlinkSha256": "ac1ffaf560c8ae07af83adf73ee054fda0a8da7b749fac76606f4ce3c1b0da75",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNndtekYzTE1GR3gxOXIzMVd5dkRqNkd0ZVQyZjBHNlp6NGhKMkVxSGl4eTJUZXMwYlVDenNnV1E1bEtVUHl5NUVhVUI1VkdXNWNsTmdiOS9wMjc1Rnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5Mjk1CWZpbGU6UGFjdG9UZWNoLTIwMDBILUYxMDNWQy1TVExpbmstRnVsbC5iaW4KZ0l3bFFuRGdrQzR3K29FMHY3amxaeDJEaS9mVGtYeFA3UTJLcEpna0hScllkMFNtR3pVYWNlOWlNVWxBOXFFWlRoc05vSHVnSWc0VnNFWEd1akx4RHc9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000H-F103VC/20261124_0542/2000H-F103VC.pfw",
-          "size": 87152,
-          "sha256": "58c5fd7af0e9501e0dd09b6f5bbf1858a9985ca1ee0ad7f1898aa52c14ade9ef",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNi9kRnJmTnlpa2pLdzB1elRvdVQxekZxVEZiWVR5VnphaENwWDQwdTZyQTBGamorSHcwb3RnRjRHa3VWdEc5MHE2ZzdVY01XVGRKbUdFVWVlZ2poVVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MjkyCWZpbGU6MjAwMEgtRjEwM1ZDLnBmdwpnNkIrVVVVcnBzb0hFSDMxN29VeXN3aUdvN2xFWTk5UHp4elh4cnJNOVlIR1dXSHV5aHVFbXVDVXZNKzFPSnBmWEVTRFpSeDdGamNjNXg1a1pZNUpCUT09Cg==",
+          "stlinkSha256": "9978ccf7b95c2e9392ac876f25b20731f2876f11c94a8bb5901097ad94145764",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjVpYlNsZ3BiZUYxWkJqSVk0d3dXRlIzeHA4QWtTbFhJa0dwTE81dGNFOTc3UW9mUHBEMGl5cnQwQVZsa3g4QjR4SmJTQlJkY1huVmltVVcvYzlxbUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTg4CWZpbGU6UGFjdG9UZWNoLTIwMDBILUYxMDNWQy1TVExpbmstRnVsbC5iaW4KaVRCT3FZVmhWdmd6YmtjbTNaK3N2YlpPMHQyQTVWT2lYdmJITk9odjRUQitIekwvYkZYL1FOb2hMejdDOUJBWnZVNzRaYzJkM3o0U2dqU040MjBKQkE9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000H-F103VC/20261208_0002/2000H-F103VC.pfw",
+          "size": 87151,
+          "sha256": "42b22badabea77aef787a543de91dafe4ccc01e596623db35a561ed5f00663cc",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjN4Q3FVSXRNYkVFaVl0QXF0MTlLUVVnTmhhNGRDZ2RFb3hLU0w4cXFWQ3FsaTdDanVyWEMrOXRPeUNlZXcyLzNscEV3UVZJN29QOVJkN3BaVU1ZMkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTg0CWZpbGU6MjAwMEgtRjEwM1ZDLnBmdwpoL2FubC8zVTBqalRHRXNrOTlQUEtiWnZlNllxaE1JelVGeHdXYUROYTg0TTZKRmJoZWNsbU9zSWNQZXF4eWxJa3pTQzgxMFQvbE5rMmllYklDcnpDdz09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000H-F103VC/20261124_0542/2000H-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000H-F103VC/20261208_0002/2000H-F103VC-L3.pfw",
             "size": 104572,
-            "sha256": "92f8b5bf05afcebf271e65b753a2edeee806c7554e9af043092c8aba0d98fd65",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjdkSkVSbGVkcXF5WXNUZXFWVFB6TStGT2tIbzlVUGtKdW1CbzQ5V05WZ2ozZ1YwOUVRNnBvejc0RG9KY0VmNXhYaC92Y2tJenQ4WFpxaHEwQ1VMVkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MjkzCWZpbGU6MjAwMEgtRjEwM1ZDLUwzLnBmdwozSWcyOGhFWEVBL0swaGREalQvTWNQdFlYZ0hTcWJ6SjNPVGNTbWVzZVoxVmsxZUFPb3VaUFc0Rk4wMU5hbnBqOVZSajRYUlA4RDlGYlRQa09lMkxEdz09Cg==",
+            "sha256": "3c07a85e66cf4bf330b166a065d2ea7ec829f3d5fb9fb1b5acb4aef27554d9f5",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNng5TTRQbGdCQzdUWkJMT1JTOWFOcURtcTltV3ZrOUQydFpKT3YxUnNBR3pRMWJMSmNtakpNY0VSVVpZbGN6ZVVYWDc5YVo2c2NqVVYvdTQrZ2F2YXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTg2CWZpbGU6MjAwMEgtRjEwM1ZDLUwzLnBmdwpJOXYwaUhBOWZjQUU1eUxMOUpuMWg0Mmw0cE1VUWxVSjQ1Ukd4S2lKQ0wrQXJvMDJ4bmlnQ1AvV29lbUVUckY0K2tDSjc4eEl3MW5SL2UrR21wVGREUT09Cg==",
             "minLayout": 3
           }
         }
@@ -65,23 +65,23 @@
     "2000T": {
       "targets": {
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-2000T-F103VC-STLink-Full.bin",
-          "stlinkSha256": "2ab9bc0e08f1d502a2318d6049f340a678229766ea8b9e3f3d8bd05fa2336b3c",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjJGZG1tSzV3M0diWHdsV1VFanFVbk9SelZheHBaVUREMnMxbmVrZ29UdmgvbkNicVZsd2lDdWMvWkd1bFJURU1FenAzM0JodTcrS293TFJWcmFpaXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MjkwCWZpbGU6UGFjdG9UZWNoLTIwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4KZjMyK05ySWRzRXVLODQ0R25OT1FEa2JpTlh2VXNyUk4rTzRlSHR1KzczMzBrYU9MTGJZVWs5b25KN0NQRlkxRUlVcjZSUWFhZkZwUjVZVEpZMlg4Q0E9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000T-F103VC/20261124_0542/2000T-F103VC.pfw",
-          "size": 86922,
-          "sha256": "95afc7c31e47a1374319763173307a91118135b1d1da7e45d86ce1c3e87c14ae",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNi9FSmJ2OUY5REdFcmZRdEM0anpVdnh0YkZiWWZXMHVEOXdUTE1zalBWSU4yMldsYlhLaSs2aFM1dkVUR294VlVvMXBJWHpsMlR3WE9Xa0hzbUliUFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5Mjg2CWZpbGU6MjAwMFQtRjEwM1ZDLnBmdwpCQzk2NTFhd1I3RzNycW1Xc2xncEpSRHdLajNMZ3IzVWxnNFNibFFoN3U3dlFHbE5wTHg3Vi8wcHhxNlg5ZS9yR2o4YThpWXF6ZVVNZE5iRkhuRDZEQT09Cg==",
+          "stlinkSha256": "7bbe34d56347ca3211203e6664ee8704e3148f0c53cf4d9234fad4935deb84b1",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjdJN2dzMmkzOGtzWFhzTzV0QjZiQXYvSWdtTWpZMkJPbE1CTGE0MEY2bm03QkFuU1BrQzZ0SnpwQ0F6azZxRE9YNVVQRzZBRjhzTVZFUExsOHFYUVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTgzCWZpbGU6UGFjdG9UZWNoLTIwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4KaGxoUnRzd1JXQll6dVlnNEV1SjJGajJ1R3VCOXVOdHZuNE1uUER4ajRkeUdaa2psWDdsWjN6c2E2V1B2Z2lnQ3liU1JNNUZGOGVTajcvdkRNNjVvQnc9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000T-F103VC/20261208_0002/2000T-F103VC.pfw",
+          "size": 86921,
+          "sha256": "f3de5580cb18dabeed1bd876c6eb75c2f88786fd3ce35d41df22f10730660870",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNnc0K0duSFg1S2QvUi9QeEdhOTJ3Q3RCbVh5UjNFQ1lwc3o5MW5kTHpZZHRQcFhSdGc0ckxmbjZ2dUVtYjROSGZOUmNOTnNyM2hsZXlSbVczWkNEQ1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTc5CWZpbGU6MjAwMFQtRjEwM1ZDLnBmdwpGQnVGc2R5RnFWY2xTbEY5aHR2Yzdra3dOT3JJQTlVdUNEM1RhY1VPd2tMM3ZsbGtyaHpCK2VXVHg4VmUzS09Ic1JFdjBWMFlId3BycUI5SFJsYXZCQT09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000T-F103VC/20261124_0542/2000T-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/2000T-F103VC/20261208_0002/2000T-F103VC-L3.pfw",
             "size": 104292,
-            "sha256": "10ac830e4611bc6fb51ba20cc09abf7f3993580a98115503a5f4de76d9687b33",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNi8yaWVIWjBFUlFpejRuMm9jdXhBSGZvMjVGd3JXUllmdS9RcWkwa1hVMjZqOW8wYU5rVHFacVh6Qk9wTEl3OTFxVmZNVU9PSHBkTjdQYmVtZFkxSndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5Mjg4CWZpbGU6MjAwMFQtRjEwM1ZDLUwzLnBmdwp0K3Q4SE9pbTJIaDgzVGFlSERvZUhuQkZrUnU5Q3BRNVluR3VsS2xYaE5oc3ZiNDhrZFVZNWExNTZMbTBHTjIyVFZyRDVubzBXbEZ4QkRtODdNQzBCUT09Cg==",
+            "sha256": "9a897317880c63d12dd5cc1cf14ad58777148b082c9ce64386fe9e8be74ac14a",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjlSSFpzeDEya1FuS3F3cWxYTjgweUhyL3ZDd1BSdEhlbGg4ZmFUbDNURXlrNmxSV3YwMUF5SHBIYlJaOTRpK2NVdXhlbG5XQXJka29CVGlwcytKcFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTgxCWZpbGU6MjAwMFQtRjEwM1ZDLUwzLnBmdworcU1SU3NCWHhLdERPWmtPb1BVSlh3SktZak40ZjJsREk5em1JTW5LbFVEaVAwNWRHeHozNjVkV1ppai9FUC91ME9XUVViNjN5U1gyb2R0cy9UR3ZDdz09Cg==",
             "minLayout": 3
           }
         }
@@ -90,23 +90,23 @@
     "3000T": {
       "targets": {
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-3000T-F103VC-STLink-Full.bin",
-          "stlinkSha256": "c4ef732fc6b7741909d6aded6ad02d5fe74dd52eac48b032fdd5ebd42074a21a",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjd0WWVsdkRGc3NoYkVJOHU2LzBHWjhaWVpWT256SDlyVXFMVWZzWDNwazM3M1JYS09ZZDNodzIzcC9jMWNxNzVlSUFycWNzR2ZhbHh5TFNnL1VUTXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzAyCWZpbGU6UGFjdG9UZWNoLTMwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4KT09zL3lTTGtmaGdTK2NsVnVYYjZyQTdKZVdIRnRHRWlpcDVYQ2ZTT3hFOUJFSTMzVW5UZTRpZEFER1pPclREZHBsVzF1eWF3dlhpVThqMHY0TVFRQkE9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/3000T-F103VC/20261124_0542/3000T-F103VC.pfw",
-          "size": 85436,
-          "sha256": "f401fc2555f2ddbbf9cc835116ab4f75c4c9ba56906fcd569b2952ca17978748",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjJFTDUyYXVrSjc4aFA0MGQ4TXFLaFVTazlhTGl0ZXB6VlN6K0Mrczh1ejMrMzVkbG43cXJiNGhPVEVUSEVjcWtrM3FnTlRtZlJFT1I1TC9hRTdJUWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5Mjk4CWZpbGU6MzAwMFQtRjEwM1ZDLnBmdwpDMkxLYmtybWtYY0dRLy85bnlSTGg0dmRvM0RtQ2Y2c0REL2pCeFYzNXlZQ3ZtVkRDNHdjMUZRdVV0ZlliTGMybkF4SkRseFNIc1F5ZjdlTGRzZVVCQT09Cg==",
+          "stlinkSha256": "c89c763671adfe3a605c1772201ccebdf72410b4e3d301aaf3768f22798e4833",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNnp3RW1nem1YZm9makVmTTBxL3B1bVdPaHRQajI3dHl1VGRsa3A3dU5HQU9zOVgxaERadkltTWo0enl1SFV4bHBSVDk3L0N2d05yZ1dBMHY5STRHaWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTk0CWZpbGU6UGFjdG9UZWNoLTMwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4KM0I5aGxWT3F6V3dJVGxUVGNoeWhkeVhlSThra0tDRllBT1NrWVhwcSsvODlFMW44bUU0ZlNaMGpFbEFqZXFZMzhaTjRzT21lTzJROVV4QmhMMXNqQ1E9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/3000T-F103VC/20261208_0002/3000T-F103VC.pfw",
+          "size": 85434,
+          "sha256": "6b2ea9d399c2f5a85a251396375dfaa0ebb7e38dc09acbee039e39dbc34c589f",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjRlSmNFV0xON2FKRUVodFdlNzJ1azRwN0pyUitrZlRjaGIxQ1RSVElaeTFnM1RPb1QrVDVKL3pyT1k5Z2RGVDFFZWF5RnhVMGlFcXRXRnZ3enBFOGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTkxCWZpbGU6MzAwMFQtRjEwM1ZDLnBmdwozRUc3QjU4ekJjSkJ2bzZIQXJBelNSRFdXTkZjRXhrck5RbTZuYUo5dzVLUDk0R1JRV0p0ODgyRkY3eXdkYm81d0UrZlVtb1QwS21MTkw1YUw2ZEZEUT09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/3000T-F103VC/20261124_0542/3000T-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/3000T-F103VC/20261208_0002/3000T-F103VC-L3.pfw",
             "size": 104548,
-            "sha256": "335bc8af3a3f4d49b28685db69f8c1b73df17f5e840896f5b2b3d5f037b1979c",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjlieGhGOXFpdk90VWh1Q1dVMW1zZ3hBZG5FejFwRXRJR25VRS9IazZCd2Z1cDM2TGxNdjVsclBJNlhxRXJPMkY4UnMwTWNua0VIcWZ6RXdZNTJoQlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzAwCWZpbGU6MzAwMFQtRjEwM1ZDLUwzLnBmdwpRamxSUDBSaEc0VmxIMmZmc3hmUkh3MHpiM1dNQVNYRVZFV0dxa1FHdE9ZMDdqMFg3aVNjbFJLRTJ4R3BCWUpSa2dMVnM1U2lLWHFIcVNhZitKVjhEdz09Cg==",
+            "sha256": "16014ca97b6a99fa0dad7eb3a988317527e039e500a3fb16a741ed7c81277261",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNitaQ1JJMnhiOUluUXZwRHBwNU9Ub3dqNW9DZGdiMTJyVzk3Y01XRFNvSWdLNU01TWdLL0F0VVBkMkpZbWlMT0tWZGVzMHlIRTNJaEJubU1od0dEUmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTkyCWZpbGU6MzAwMFQtRjEwM1ZDLUwzLnBmdwozYXpzMTM2cTBpNWl2bGxzZmxkYWppcmVKYXJ6aEdaazNpWWd6bjY4N0l6SEVmTFNNVTVUcVBTTnhMNkhYOTFHcHllNDZldW9pQU5QWUsyTU82TGpBdz09Cg==",
             "minLayout": 3
           }
         }
@@ -115,32 +115,32 @@
     "4000H": {
       "targets": {
         "F103VB": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VB",
           "flashKb": 128,
           "ota": false,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-4000H-F103VB-STLink-Full.bin",
-          "stlinkSha256": "27b7fa1bf9b10ccb113319dba21fee5753829026a0d93fa78b58015950656363",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNnhOdVVjaDV6NDJIR3JUMjFmWDdHM1dEYm9mSlBERFMwRktzTTlvVDAxYytudDkrYzl4R2VUMGduL1NkdCtYTFR5VmIyWkdXRmdKeHNDVGI1eWtjVmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzE0CWZpbGU6UGFjdG9UZWNoLTQwMDBILUYxMDNWQi1TVExpbmstRnVsbC5iaW4KUkpVMHFZVi82UFhKYkI3VVFNWVgvdDl0MGtHVXdaS0JBT2RXbUxoYjBQdW1Zd3hVb1k5dmp2dVZTUk9ySzUrVFhsVTVETC91Uys3VnBKVG5CN1l2Qnc9PQo="
+          "stlinkSha256": "7dfca8bda79d2066280905edc27f453fa9cf66eb917131812774ef583a7aa7a8",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNitXTnI0WlFvZGszMm9ZVTRSVHVveWZoclZzdmo3VlZWL1JMeWVCQnhCd0NpK3BqaFdYUXZGY28zWW1tMEkvRnMyaXZsMy9EMUpkNHFVV0h0aFN0Y2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjA1CWZpbGU6UGFjdG9UZWNoLTQwMDBILUYxMDNWQi1TVExpbmstRnVsbC5iaW4KQWlaRVhsMU5IUmVJRlhnbTJvZ1JzZDNkTUpRR0NSMWUycEZRRnloait6cURkbzNtdWFLRGdsK3RJNGNGempxTjQ3VXVMd2Y1cGRsQWk3RkxzbFBRQVE9PQo="
         },
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-4000H-F103VC-STLink-Full.bin",
-          "stlinkSha256": "8da4b67927d00671b85eae82d44acf3f37a5bd224023e4632361be6829539b89",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjhrVVU3ME16RHlPdUZRNnpxeE5Wcm9hTWFabG11ZEQwbmZ5NXI4bGxrNkF0Z3QzazVZWjZqanBqSFVJOUlxR3J0K3NXaEtGc1VUb2wyTmNPQUxYVWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzEyCWZpbGU6UGFjdG9UZWNoLTQwMDBILUYxMDNWQy1TVExpbmstRnVsbC5iaW4KMlptR2ZQZFJnSEZVaWFiN2xkMzUwbytJR0dJZnBQeHVJVmRBN1VBbStvcklQdnV0ckw0S0xkaUZycmZGbjZ1Y00wcFVIU2V4cVREY1U2bmxWVmFkQ1E9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H-F103VC/20261124_0542/4000H-F103VC.pfw",
-          "size": 87664,
-          "sha256": "338f4a01dfc78959b9a975feaca53c75388ee23a74d52fb49dfd365261181130",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjA0Z2FlYXRMQXYrUzV0bFViZnVqNllEUDJxQTR2OTVORGhVLzNIUXZXeFg3cVgwQ09xMi9UVkNFVjhoRC9CbUx5SU9pdEx4eVI4SVBVVFRyZzJXTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzA5CWZpbGU6NDAwMEgtRjEwM1ZDLnBmdwpkSVd1eTVKZEl2eFBzaFkrbEpBYjNwRUtZNWZEWW9na2wzdTJjckxKMmpHNUpEQ1VGMVpxUnIyMnNWVi9qK1lQRE00R1p3Wm5OMENSZnBYS0lYcXJBQT09Cg==",
+          "stlinkSha256": "4e883c4a108da74fa1238a0bb0644d5e7acd547e3697c3e26cae47a755a40932",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjJvL29iYjc0dmdSeWlWbXNDd0owamdncnRVRjhMRTdzUkxxd1UxTmhwMVpEWGJ6bVVUeURmakJjWWRNdy8yOWh6bWh1cmN1Nit2aUNMRUhhSSt1U1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjA0CWZpbGU6UGFjdG9UZWNoLTQwMDBILUYxMDNWQy1TVExpbmstRnVsbC5iaW4KejdCTU1OdUV3amI1M0VzcUFuenZ3SW9FdXdsL1hZZWU4K05EUmJUalNsb290Yis0QUIvQUxxK29La1dEbUdXdmN2WGhjMnMxd3p1QXorM2ZPTXBsQXc9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H-F103VC/20261208_0002/4000H-F103VC.pfw",
+          "size": 87665,
+          "sha256": "64580b0d0989477c681522377a1f2e1e522ac0a6082bec63f404c88cbc40e6bb",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjVtVitpK21sSDJVYzhXMWM2Mk91NUsxQ3B1KzNkYkFlUUtYUW00K0VjZGZ5L0FhT2VIcC9kWFgyNm1pRGxSUFNXaUphcUwwSW1iMDVrSDF6L3laRUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjAxCWZpbGU6NDAwMEgtRjEwM1ZDLnBmdwpUQ2I4SHlvdVVzNURFbm8xWFFzVFdWaGJ4RDZBY1hKakRCS0RGNTZ1SG5xSno1UzBtdk0xdTB2MWJ1NWhFZzRmVllVSUtoaWZMRzVKaFBWUS9QOUNCZz09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H-F103VC/20261124_0542/4000H-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H-F103VC/20261208_0002/4000H-F103VC-L3.pfw",
             "size": 108212,
-            "sha256": "af2dfb0ff9dc53417301cdee8f613278b0cef10d793ffaaf56ec458d5b6cabd9",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjdWTm9qZHhEUzUvK1lWTWtmMHU0bTVPWWd3SE9IUHBlWXpjMGFzODQ4aWNzeE5oZEZqdHEzRzNtUXdNMHNxRVd2OHNNckx6SmFNUi90QzNTeTVBVHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzExCWZpbGU6NDAwMEgtRjEwM1ZDLUwzLnBmdwpYVGRuajRaZU1VLzZKay9sd1BsWS9NaSt0cTFHMFdpQ0VoWWRGMmExVGp1cW5vbVdrdlJndFdmTXhnNkU5SnpkVEJOdTBhaTR4a3JIRUVMbENISEZEQT09Cg==",
+            "sha256": "b40837d8fb876935c2e28b6f9495b9ea3a3206c50de4be663bf4451a6e110934",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNitmdkZBbGxaRFNEc2RWTVMxZGliQnFpTHgzdjFuQ0plazRaa1E1VGdxcHJDclNpYkROQWFiellFeTE0RkN5MHpaYmdDa0k2QmVwcHRkR0FGcUZNV2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjAyCWZpbGU6NDAwMEgtRjEwM1ZDLUwzLnBmdwpTT1VRS0o5em9WWkFiY3QrbnRpNEZKTHorUlRPY3VibDNESlBTUGRKYTlJZXZ1T2E2VGhid1NINHZVUnk3anB5TDZmMC9VKzc1TUREM0FtbStOT1pEUT09Cg==",
             "minLayout": 3
           }
         }
@@ -149,23 +149,23 @@
     "4000H2": {
       "targets": {
         "F103ZE": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103ZE",
           "flashKb": 512,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-4000H2-F103ZE-STLink-Full.bin",
-          "stlinkSha256": "121e0e5aa066f7e4727d7942821b4a5e47a647a244ff3bf4539933f3f7ccb6f7",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjNvSEhGbnNmSFN2TVVmRHBUSjVYY3pMT2lhVkl0amw2SWo4dnNFcXNjSjFLTjdyeUxjRlFBZlhQemF5NlFoTGVNQ3J3TGRFcEtmRkRYTlNwMk52WndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzE5CWZpbGU6UGFjdG9UZWNoLTQwMDBIMi1GMTAzWkUtU1RMaW5rLUZ1bGwuYmluCldNc1dqL21wakRiZlQxY0k4Y1BKNSswaTBpODJBOWJrU1pRVXV3dDRiUEQvTE5MY1lQbTVvOVRRTGxWZVU4QXd6MmhkNno2Y3pxczNFbnBRTVlOa0J3PT0K",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H2-F103ZE/20261124_0542/4000H2-F103ZE.pfw",
-          "size": 89159,
-          "sha256": "ee2bb127cc2bf7d57b04a8f89bd42e8cbf83ddffbe3a4d6123f2a929eb2843d8",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjBVSHRBcGx4YUdybDM1TVlLYTY5UFgvRGEvMCszWmR5UTcxbGQ0NnlGVTdFVER3K3ZWMHRHQkhJZnArbi9iakdaZ08wbkJvbEsweVhKWWoyVGxKbXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzE1CWZpbGU6NDAwMEgyLUYxMDNaRS5wZncKQVRYVmNmNUtyTDJnSDBlK21xRzhmUXQvZlVqSVJKU1V4ZFE4UXRWWEVXQzdXV1VIalJrQ3NDREtTd3RHeVBkNVZOa09NRTM3WXdLaG1QYmlMdmN6RFE9PQo=",
+          "stlinkSha256": "51a3d35379e9c3f0690699ba60c37743b4b4bf9b68551b60ae49a654a249d891",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjBEdWxTdFJOQ3A5ZFk4a2dxVXVBeTBITFE3V1Y0UHlkdzNrWWM0b0hwaHVlc2dJcHRuZGNJZ3h0T1dXNjZSNHR1QjdlYlZRSmRPdHVYK29aZXFYUkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjEwCWZpbGU6UGFjdG9UZWNoLTQwMDBIMi1GMTAzWkUtU1RMaW5rLUZ1bGwuYmluCkhIRm8rS2dxRWc2SVdOeXFpWFhIbXE1NWdWRXRYODk3a1lRL2lyRVN6dXVBQVgrdmNLTnVvNlpnaXVYMDdLcDluWjQ5RHVSaDBXNHk0dXhrU0gxN0NnPT0K",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H2-F103ZE/20261208_0002/4000H2-F103ZE.pfw",
+          "size": 89161,
+          "sha256": "2d8303eb3e62fc17d79b8bc123124c056da77b46969eda569049bab594973da3",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjNuZUxVay9jREkyMU04VDUvZExhSGF0ZHV6T1VwVUlTRHJ6b21yazlhenZDU2tzWTluVWhTRFdvOFBZc0xVdm1NQ3o1aHRhRmY5L2pmUldoclR5bUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjA3CWZpbGU6NDAwMEgyLUYxMDNaRS5wZncKUGszNjEvTUt0bHBRVEtMQ1c0ZGNKQWdaS1J3RnJ6ZWlWM3BxSXFxd2ZyT0ZGaTZWTGcxTmNBWE1wMnZ3dWltd010MW1waXIycms5MmtDb2k1UTVhQnc9PQo=",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H2-F103ZE/20261124_0542/4000H2-F103ZE-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000H2-F103ZE/20261208_0002/4000H2-F103ZE-L3.pfw",
             "size": 110700,
-            "sha256": "75e90037851b080732bf75637c2cc2b2584573ad9d9fb9caecfb3cada4c64254",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjN5U3ZwUHBiVE5IOHU3ZTN6ZXEzWWRLTytIQ1VGVzI5aXVHVFRENWF0alpOZUVqYXpUS3pqWTh4c2d1RkMzUEpDMktNZVlReTNsdG5LTEtjcU5BNUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzE3CWZpbGU6NDAwMEgyLUYxMDNaRS1MMy5wZncKSTVxY3gvMTlsRGhXNW1qY1lNRE43MS81UWJnUHc2aHBnbWJYZjRKRVdNTVdoYVQvOEo0dHVHdE1OTnlYQ3Q3VHBkM3JwRjFpZXVwUTF5bDVXUDVZQUE9PQo=",
+            "sha256": "52a3eb24c93733bd88a6a2b011cae4fad5e77496e120e8f3d69e76ca62548807",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjFKeENuYmFmRHh3WWYrTTF1ZTFyWk1jNGdYN0pSYUc3WmhVNTdmYTlnNTlzaDhGMjhpYlN1OVd2RDd3eVh6amVmK2pKVEdGQlcralJrQVg3TTJOTncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjA5CWZpbGU6NDAwMEgyLUYxMDNaRS1MMy5wZncKaFJnUGRPdHRqdlFWdU53RmhESXZxVFE1MmRKRzh5S3dXQWhRbjZtS0cyL093MkRQTFQwNFlzRHVmMkYrVTZ6K0RVL2FkYWxRVVZUY1pxdUlsVSt1Q2c9PQo=",
             "minLayout": 3
           }
         }
@@ -174,23 +174,23 @@
     "4000T": {
       "targets": {
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-4000T-F103VC-STLink-Full.bin",
-          "stlinkSha256": "ce52ae3e4ac0ae129a71def0ba57c9c451a9e296cc03c418fd8ca28851d7a8d2",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNndqT2RrQUZCUHNGcVh6RERUUEtLNHI3RVF5bnY4UkNrL0lEYUFoZ0U5M24wa2FTK3JLZGRJOGxkVWNSNGY0WmkyN3IrcDdHbGpMOTBUZGhpSC9oT0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzA3CWZpbGU6UGFjdG9UZWNoLTQwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4Kanlnb0M1V1FuTWErNUMxaWs0MDl0KzVFcmVLOXVoWDhyYTRmZFkwaCtVdGtRVlB4T3FGTXc3NlNzcllCWDgweGhsQWxkYTFsT0h0Mkd3azNWeFpFQ1E9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000T-F103VC/20261124_0542/4000T-F103VC.pfw",
-          "size": 87907,
-          "sha256": "aded9b6b1c58aed545324fcd936aa379bc37e0fffcd9c3709167808936b5d419",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNi9jUkxXK2RmV3AxOGJIaFdxa1dJRkdoWHhCaGs4OXp4Qk93Y09aaENTQjBTVy9Idm9jdUJvQWtGVTB4QWp0aEtkNXBIWGN3eTUxMUJ3M1dESUY0SUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzAzCWZpbGU6NDAwMFQtRjEwM1ZDLnBmdwpKSXA2Z3JNNCt6OUxKWmdlOHB3M1JocHROUzZnblJpKzdNbFkyN1A0MTRKUWg2OEF1L1NjZXFZZDJ6MERxV0ZsT2xydTRZOVNIYVRrSzYzSGpET0VDZz09Cg==",
+          "stlinkSha256": "54fbf39c8df853bd056bfc85db2ba9ff4480da55af577b5e4db288a89d6cc5d5",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNndmVTVhMi9LMGRBaW9tcWxEYjJJeTZSVzFQTnVtZlE1QnpWZS8vYVhacS93cGRNNzZYRWs2UTNCR2ljWkdKRmx2cjNlVEVJUmd1Y3VYVlowWnZuZ3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTk5CWZpbGU6UGFjdG9UZWNoLTQwMDBULUYxMDNWQy1TVExpbmstRnVsbC5iaW4KYlVMTHFGNnB6cmIxbkVvY1VzQU5hLysrNVNiZUw2a3FhUjBVeGtnZE16dnB3Rnk0QUo5SWU1OEVXdHdHQXJKSVdTNXZJUXRiMis0Zjk3RnhaVHVmQXc9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000T-F103VC/20261208_0002/4000T-F103VC.pfw",
+          "size": 87908,
+          "sha256": "400c42cadbf46f49125519e406f26df82229501c993661cffc02004cd5537f26",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjc5cmtIWXE5VFJWNTdvMmw2QWROTUdSc3dPR2hvbVNXUDRHWG1HaGFyTDFKZFE1ampqbHE4VVhMMHA1WnhWL3JPd3pTU1NBNFhVTFpoT2c0cjNJd0FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTk2CWZpbGU6NDAwMFQtRjEwM1ZDLnBmdwpMYUxJbXp6MHpCemtWOThqUG43dDY0bU0reWFuMWNSdVhaRGllL1Z4cE1hekJwdVJRQTFtR2VxeGJiZ0NIUjkyS0VmdUlZOVBrS2xJQ1YvUmd5U3FBUT09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000T-F103VC/20261124_0542/4000T-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/4000T-F103VC/20261208_0002/4000T-F103VC-L3.pfw",
             "size": 108776,
-            "sha256": "b7f24f4ddc4139ca292c0860e69190d7a1925447e6383eedcae86c6b9b536e84",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjl6UmQycHZ5ME9TOVlqMU9MUG9VUEVBV0NUdU0xN1NmdndpTElsZlBhSzRQU2VhQWpSV3Rab1pyNnhKMU11OHVrdmNCQ1pIbU1qZnZqRHplcFEzbHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzA1CWZpbGU6NDAwMFQtRjEwM1ZDLUwzLnBmdwpSVTNzaGV1SnFlYm1UM0k5OGJOWXBGRm1GU1BjaGxEYmVod3FydG4vOGtTQmQyaUFQOERyQllrL1c4N3lrK1Q2SVRvMGxVbm9TK0tzRklrQ0xSMmVBQT09Cg==",
+            "sha256": "2ed27311a74cf253177c783164dcdcd44892f6bc61fb3d4110ceb342c76cfa49",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNitnTlFKeXZJd0plNWVWTnRQTDZKOW1xK3hwVlFsclp0WFpnVUx1OGNzMFVPRjJ6d253Q21oVGduZVUwNWF1VDhpM3h3ejVwOGRVUnRVdUN5OFpvOHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NTk3CWZpbGU6NDAwMFQtRjEwM1ZDLUwzLnBmdwpCbTNvU01VSmpWbERIdEtwNCtIRFhTVWRNVU9vWGkzZXpUMzcrQzlNUTErREJCWFhSOVVQWWlZdWIvTVljU3hSZmhzbEh3VkZ6WWZKZWM4N2VTR2VDUT09Cg==",
             "minLayout": 3
           }
         }
@@ -199,23 +199,23 @@
     "SNAP2": {
       "targets": {
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-SNAP2-F103VC-STLink-Full.bin",
-          "stlinkSha256": "0a0cb6afbf67c9c2819eb9c9c2d52472d2465b8276eaeecf7e4c55f37d72c119",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNi8wRXdDZ0tYU2NxTWNjdnI2UjZFcWxLZjg4dXNkQjVOUnJlZFFRbFhTcUFNeEFVaTF3OVV4b1luV0EyZzBNd1hwSUFkK1VYY005Nzl6dldDeUVoRndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzI0CWZpbGU6UGFjdG9UZWNoLVNOQVAyLUYxMDNWQy1TVExpbmstRnVsbC5iaW4KWXYvNjl2MTdlSUdaaUtTK2xBVlVTOElHSGdFL01McmtROVk1a1ZnQUN5YW4zK2lsZ3p5OEROdnFZMVN1dENYMCs2aFpvUnVrUllZa3VXaHBXZlFtQXc9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP2-F103VC/20261124_0542/SNAP2-F103VC.pfw",
+          "stlinkSha256": "e22a007d955206a7e0fab66a336458a47b4fb9bd8aa72e1991d5fb7cdcf71481",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjJjbVdLeUFsb2JJZmRicGloeFMxcExUVkliZDIwRmRIZTB6TUUrNGdhSm96TWYyK01oeDNuMTk3eHlMYUJlb1ZPa3p3YXhOMVJLbUdYc1B6VFNoK2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjE1CWZpbGU6UGFjdG9UZWNoLVNOQVAyLUYxMDNWQy1TVExpbmstRnVsbC5iaW4KdzJwQmlnWUpHZ29PZkZva1QvbzdZOVM0RzIvQ2RSWG9GZUp0N1NCY3RmajVKdC9FVXREb3l4cG5USENIeStnUkhzWE9VZHlGSUFIRkRnOEdmUlhiQVE9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP2-F103VC/20261208_0002/SNAP2-F103VC.pfw",
           "size": 86922,
-          "sha256": "e9ec31c4179c9669e02d0fbb90c745031190d4dcbf433794976ea280e361dc3e",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjVHNE1LNmQyU3kxQmFuQktRdjVzWnRKSUZRMXRRYmpraGNWdGR4VCsrb3NDM05qcnI4UjUrOUsvcENZZVEyTVNYczhtUzNiYk9mdTZTU204V2wvNndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzIwCWZpbGU6U05BUDItRjEwM1ZDLnBmdwpEM0YrZmtKNVBkUVdBWVNRbDlvRzNvNEZwa1hvQ2t4OWdLOFFRWlN1Sk96Q3Q4WG1XYXhmTU1JdDJaSnVESlphUE5USUhwWVd2UjZEOVg1WUNlZ2NBdz09Cg==",
+          "sha256": "643e4f20847ff0b55785738e2cfa7546e43b99837f851202ace7e50fc11af46f",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNisxa0ttOUttT1dhWEp6M0twOXIybyt1bVdPK2xuRjFnSFpPUldwcnZtSUVvU2dJM2tGVlA3Q09ncjltWGNCMGtoVnlEaTd4Z0tNcGx2OWtnWERTS3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjEyCWZpbGU6U05BUDItRjEwM1ZDLnBmdwp5dmkrV3VpWEFvTnlXYUU3cTdhdFVyR3MyRE9ZMm1ZUkh0TXl2Uk9TSndOcXg3MTRnTkFSMFRXZENKUWQxa0ZFZ0tZekh6Lzl1M0hMSTJwcHNaSjFEZz09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP2-F103VC/20261124_0542/SNAP2-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP2-F103VC/20261208_0002/SNAP2-F103VC-L3.pfw",
             "size": 104292,
-            "sha256": "6fc3640ef2c52bd4f2addcc993d678a62192ddd3e731d37436d11618db8ad626",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNnlGcmc0M2dIU3hVVHdoczNyc0txSmVGUytqKytVZ1lJeTBMOGdCMHB2bVlyaUZHWTJ2UWNFZTNrbGFsaEpYT2NibzhBN0ZpdUN0VzNEK2s0R3o1QndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzIyCWZpbGU6U05BUDItRjEwM1ZDLUwzLnBmdwpmU0VGb3FKdldmdTVRZGZUbXBFSWkzRDNkcWk2cGx6OVQ1eDhqMFc4YmZZejZXTmYxeWxKbTBTa2I4elpFMFFiYzlVcnhhMHVKYzhBbUhpTi9TNWxEUT09Cg==",
+            "sha256": "6324c8e71880952ac245bafb7f561b3633b98adc8dad7229b525b7550d249371",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjdiQWtNaThxOVFpeXd4QnhRanZYU293aWkybVNXb3BpeE5rOFZSQXpBZlBUZktWeGozYlRLS0VxYTJFeElad01Oa1lscnM2VVUzN1JFT2V3SEtEckE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjE0CWZpbGU6U05BUDItRjEwM1ZDLUwzLnBmdwprZUlvQ1A0US9Nc204clV3alM1VUFMWE5BS1FnSmNIWUkydmtEV1Nxa0RaMm5WZGFDOVVpdEpFQ2Zkb1RjOHVVam9GRTZyb2JDQVQrWU05Njd0WXFDdz09Cg==",
             "minLayout": 3
           }
         }
@@ -224,23 +224,23 @@
     "SNAP4": {
       "targets": {
         "F103VC": {
-          "version": "20261124_0542",
+          "version": "20261208_0002",
           "mcu": "F103VC",
           "flashKb": 256,
           "ota": true,
           "stlink": "https://github.com/leecyrille/PactoTech_Public_Releases/releases/download/earlytesting/PactoTech-SNAP4-F103VC-STLink-Full.bin",
-          "stlinkSha256": "604b19bab778b35a200c3c2196413aa548a8e2e499d5fcb3e12e484f4d622e65",
-          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjB5Mi9LK1NlM1dYa3lDWExxTEhPckpucnFBa2UrRGF2K05TdXBGbXpHWmw2bzVlUktVMW5Ebll5Y3BlSERLdS9tVzMwMUs0clVRS05QS01WcmtoSkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzI5CWZpbGU6UGFjdG9UZWNoLVNOQVA0LUYxMDNWQy1TVExpbmstRnVsbC5iaW4KdmkxOXdtSzNDaEtzZUEvSHVOL1o0bGZ1NExTQ3hiaUFDWXJkR0h6YjMvRXlveWR5M1BYNWVia3JMVHM2S1d6bVdBWSs0eUc1YWg3eVRJTW5NcGdsQUE9PQo=",
-          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP4-F103VC/20261124_0542/SNAP4-F103VC.pfw",
-          "size": 87907,
-          "sha256": "e9abae88c678d238535c00bd500da15b83a335c17089a881f02c0b875ef744d4",
-          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNi9pb3hXUW8xdEhqSVRRY3JPTlpVekx1OWVjWllRbCtsR3c2aEUvNU05TnA3c0M1MjlicWlXamlXT3JidGhjdDV2MmFMM09xSWQxK3RCeTF5MjhSZlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzI1CWZpbGU6U05BUDQtRjEwM1ZDLnBmdwp1eWFyTllxQmcyVUI5TXBBMnRnWFM4NkMvanEzZkRvTzVHYk5ER0d5Q0Nqa09OU1dURjJWM0EvV2svVHVranBLTW14YlNaVGY3dmVsNDlqSnQwZjVBdz09Cg==",
+          "stlinkSha256": "cae7a96717b716962a94e128dfe9a9416576c57d6b7d51278f400bdac2c52d88",
+          "stlinkSignature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjN2dkRpRmVhQUlhVEF0QlZBVjF6anVpVUVvVW01ZHFVMkx6aXBmKzMvc0c4Z2hMWVY0YzljMXVlWlhPT1lqTDg5aTcrRm96MjJRRkx1b21mQW1DZlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjIwCWZpbGU6UGFjdG9UZWNoLVNOQVA0LUYxMDNWQy1TVExpbmstRnVsbC5iaW4KQy9ZSlRjNEVWOGs0bktOUFB6UjRCQ2twOHh2ajF0a3lWVC9FdUFncVAzZnozQ1BrVFhGdXZnb2tDOHpNMEE2STJFVUNtZ0p6aG9tUTVTK0V4MGo4REE9PQo=",
+          "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP4-F103VC/20261208_0002/SNAP4-F103VC.pfw",
+          "size": 87909,
+          "sha256": "8c6f865f438ce5bfec24936727e5c7b796bfbb494d4de24f60f07fb3eb7bdebc",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjZUQ1JBSjA4U2Roek5YYUJuUXc5TFUrVm5JbGlCWFIxbzY2NTU4VXp3VnhvbGM2WWRxc29BUmZlbFVYamlVOUg1TVRtTkxQbDRWSTdBZmtXTXlHZEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjE3CWZpbGU6U05BUDQtRjEwM1ZDLnBmdwpXdXZNK25raHYwZ1g4OWdCa08wYXlCWW9pNUo4WXBQVW1XRnRYYkpTM0tNVEhOdkZETDF2Zm1jNDdVbVUrU1ZhbzVmMSs0WnVJbENaQmJsYTJzTDFDZz09Cg==",
           "minLayout": 2,
           "l3": {
-            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP4-F103VC/20261124_0542/SNAP4-F103VC-L3.pfw",
+            "url": "https://raw.githubusercontent.com/leecyrille/PactoTech_Public_Releases/main/firmware/earlytesting/SNAP4-F103VC/20261208_0002/SNAP4-F103VC-L3.pfw",
             "size": 108776,
-            "sha256": "8e1b259532eeb10300de57ec974b16b2079100da22e193ed69040f07c41b70f4",
-            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjhzaVJ3Ny9UMnlpYXpHRjNqRk9pYldYM0FabGpiQlh6R0pPZm9yZ3V4cmNUOVdjc0x3cThmYjRqUTdXcmtEZS9NM2NEVnZnUnVmM1NEcmV5R1pOQ1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDk5MzI3CWZpbGU6U05BUDQtRjEwM1ZDLUwzLnBmdwprUm1FeTZWNFFob0MxMXZOQ0N6WU5NbjBBa3dDa3FJczA0L2FlRnlyY3VQbVczbG9GMmljNFJvS1RsdThSTktBWk1vL0d2OTBDaWRWbnVXd29pWDVCZz09Cg==",
+            "sha256": "2bda86cb1f5977f5e95540031bc87551417a8438e8d117c3d27afa16fe9e8c80",
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaUZSWUwyZ3FVNjFQUWtRN1I2N3kzalloUm8rR1o1K3JnYkFoVFFWazc2ZGdHcGMwSmVIS29mT2I3QXJtd2cyejNBR0VkMUVobUVaZS9tSzVremx5bHVuUW9CUmJUdlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njg4NjE5CWZpbGU6U05BUDQtRjEwM1ZDLUwzLnBmdwpJVWNPVC9rOEs3aUlIbENFL1hqM24vQkh2anNmbW5pUVhUQ2FrMkFYaWVHeXBDT0pTVXpTSDFUZFFKbDRvZmRjbXZCSlI1M3NaUGFCYjVPMmxxNWhCUT09Cg==",
             "minLayout": 3
           }
         }
